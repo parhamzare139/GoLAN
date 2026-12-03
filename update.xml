@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-    <version>1.5.2</version>
-    <url>https://github.com/parhamzare139/VirtualLANPlatform/releases/download/v1.5.2/GoLAN_Setup_v1.5.2.exe</url>
-    <changelog>https://github.com/parhamzare139/VirtualLANPlatform/releases/tag/v1.5.2</changelog>
-    <sha256>0B7F145D3642DEB837CEBFC743ECC56447B5FD57579982BB5820C4FC697A2927</sha256>
+    <version>1.6.0</version>
+    <url>https://github.com/parhamzare139/GoLAN/releases/download/v1.6.0/GoLAN_Setup_v1.6.0.exe</url>
+    <changelog>https://github.com/parhamzare139/GoLAN/releases/tag/v1.6.0</changelog>
+    <sha256>8425949448ABF2D89DC3BCEEB9E4D8778C4B3ACA590EDC4EFB0F5AD90498EE4F</sha256>
     <mandatory>false</mandatory>
 </item>
