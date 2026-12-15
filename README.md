@@ -15,13 +15,13 @@
 
 **[دانلود آخرین نسخه](https://github.com/parhamzare139/GoLAN/releases/latest) · [امکانات](#امکانات) · [شروع سریع](#شروع-سریع) · [English](#english)**
 
-<img src="docs/social-preview.png" alt="GoLAN — virtual LAN for games, public networks, chat and voice" width="900">
+<img src="docs/profile-v1.7.png" alt="GoLAN 1.7 — Personalization and profile settings in Persian" width="960">
 
 </div>
 
 ## GoLAN چیست؟
 
-GoLAN برای چند رایانه یک شبکهٔ محلی مجازی می‌سازد تا بازی‌هایی که از LAN یا اتصال با IP پشتیبانی می‌کنند، دوستانتان را روی اینترنت ببینند. میزبان یکی از بازیکنان است. سرویس معرفی شبکه فقط برای پیدا کردن میزبان و فهرست شبکه‌های عمومی استفاده می‌شود؛ مسیر ارتباط اصلی میان دستگاه‌ها مستقیم است.
+GoLAN برای بازی‌های LAN روی ویندوز یک شبکهٔ مجازی می‌سازد. یکی از بازیکنان میزبان می‌شود و دوستانش با دعوت به او می‌پیوندند. سرویس معرفی به پیدا کردن میزبان کمک می‌کند و ترافیک بازی مستقیم میان دستگاه‌ها جابه‌جا می‌شود.
 
 > **محدودیت مهم:** سرویس معرفی شبکه جای باز کردن مسیر ورودی را نمی‌گیرد. بسته به مودم و سرویس‌دهندهٔ اینترنت، میزبان ممکن است به UPnP یا تنظیم پورت نیاز داشته باشد. پشت CGNAT اتصال مستقیم تضمین نمی‌شود.
 
@@ -29,18 +29,18 @@ GoLAN برای چند رایانه یک شبکهٔ محلی مجازی می‌س
 
 | شبکه و بازی | ارتباط با دوستان |
 |---|---|
-| ساخت شبکهٔ خصوصی یا عمومی و جست‌وجوی شبکه‌های عمومی بر اساس بازی | چت با پیام، عکس، ویدیو، فایل و کپشن |
-| نمایش سازنده، تعداد اعضا و ظرفیت شبکهٔ عمومی | پیش‌نمایش رسانه در برنامه و وضعیت ارسال پیام |
+| ساخت شبکه با ظرفیت ۲ تا ۵۰ نفر، با احتساب میزبان | پیام، عکس، ویدیو، فایل و کپشن |
+| پیوستن با دعوت یا نشانی میزبان | پیش‌نمایش رسانه و وضعیت ارسال پیام |
 | IP مجازی برای بازی و فهرست اعضای متصل | گفتگوی صوتی، اشتراک صفحه با صدا و انتقال فایل |
-| فهرست بیش از ۲۴۰ بازی، همراه با جست‌وجو | عکس پروفایل، فارسی و انگلیسی، اعلان و منوی کنار ساعت |
+| انتخاب بازی محبوب و نمایش اختیاری کارت شخصی | پنج رنگ، اندازهٔ متن قابل تنظیم، رابط فارسی و انگلیسی |
 
-نسخهٔ **۱.۶.۰** چیدمان شبکه، اتاق، پروفایل و تنظیمات را ساده‌تر کرده و بررسی پیش‌نیازهای ساخت شبکه را در پس‌زمینه انجام می‌دهد. [جزئیات نسخه‌ها](https://github.com/parhamzare139/GoLAN/releases)
+در **۱.۷.۰** فهرست عمومی حذف شده است. در پروفایل می‌توانید ظرفیت پیش‌فرض شبکه را تعیین کنید و اندازهٔ متن چت را پیش از ورود به روم ببینید. متن کارت و بازی محبوب فقط روی همان دستگاه ذخیره می‌شوند. [تغییرات نسخه](https://github.com/parhamzare139/GoLAN/releases/tag/v1.7.0)
 
 ## شروع سریع
 
 1. فایل نصب نسخهٔ تازه را از [صفحهٔ انتشار](https://github.com/parhamzare139/GoLAN/releases/latest) دانلود و نصب کنید.
-2. برای میزبانی، «ساخت شبکهٔ مجازی» را بزنید؛ بازی، ظرفیت و خصوصی یا عمومی بودن شبکه را انتخاب کنید. اگر بررسی اتصال مشکلی پیدا کرد، راهنما و گزینهٔ بررسی دوباره نمایش داده می‌شود.
-3. دوستانتان می‌توانند شبکهٔ عمومی را از فهرست پیدا کنند یا با کد دعوت / نشانی میزبان به شبکهٔ خصوصی بپیوندند. بعد از اتصال، در صورت نیاز از داخل شبکه اتاق بسازید.
+2. از «ساخت شبکهٔ مجازی» ظرفیت را انتخاب کنید و شبکه را بسازید. اگر بررسی اتصال مشکلی پیدا کرد، راهنما و گزینهٔ بررسی دوباره نمایش داده می‌شود.
+3. نشانی شبکه را برای دوستانتان بفرستید تا از «پیوستن به شبکه» وارد شوند. برای گفتگو یا اشتراک صفحه می‌توانید از داخل شبکه اتاق بسازید.
 4. بازی را باز کنید و از بخش LAN یا اتصال با IP استفاده کنید.
 
 | نیازمندی | توضیح |
@@ -54,7 +54,7 @@ GoLAN برای چند رایانه یک شبکهٔ محلی مجازی می‌س
 
 ## حریم خصوصی و پشتیبانی
 
-کد دعوت و فهرست شبکه‌های عمومی برای پیدا کردن شبکه از سرویس معرفی استفاده می‌کنند. پیش از اشتراک‌گذاری کد یا فایل، مخاطب را بررسی کنید. اگر اتصال برقرار نشد، ابتدا وضعیت میزبان، UPnP و CGNAT را بررسی کنید. برای گزارش مشکل از [GitHub Issues](https://github.com/parhamzare139/GoLAN/issues) استفاده کنید؛ اطلاعات شخصی و کدهای خصوصی را در گزارش عمومی نگذارید.
+دعوت را فقط برای افراد مورد اعتماد بفرستید. سرویس معرفی می‌تواند نشانی اتصال میزبان را در اختیار دارندهٔ کد قرار دهد. اگر اتصال برقرار نشد، ابتدا وضعیت میزبان، UPnP و CGNAT را بررسی کنید. در [گزارش مشکل](https://github.com/parhamzare139/GoLAN/issues) نشانی‌ها، کدها و اطلاعات شخصی را ننویسید.
 
 GoLAN برای استفادهٔ شخصی و غیرتجاری رایگان است. متن کامل شرایط در [LICENSE](LICENSE) آمده است. کد منبع این پروژه عمومی نیست.
 
@@ -66,8 +66,10 @@ GoLAN برای استفادهٔ شخصی و غیرتجاری رایگان است
 
 ## English
 
-**GoLAN** creates a virtual LAN for Windows LAN games. Host a private or public network, find public networks by game, and use built-in chat, voice, screen sharing, and file transfer. The discovery service helps peers find each other; it does not relay game traffic. Hosts may still need UPnP or port forwarding, and direct connectivity behind CGNAT is not guaranteed.
+**GoLAN** connects Windows PCs for LAN games. Host a network for friends, share an invite, and open a room for voice, chat, screen sharing and file transfer. The discovery service helps peers find each other. Game traffic travels directly between devices. Hosts may need UPnP or port forwarding, and direct connectivity behind CGNAT is not guaranteed.
 
-**Get started:** Download the [latest installer](https://github.com/parhamzare139/GoLAN/releases/latest) for Windows 10/11 x64. Choose a game and capacity when creating a network, or join a public network from the list. Once connected, create a room if you want to chat or share media. .NET 8 Desktop Runtime and administrator access are required for installation and the virtual adapter.
+Download the [latest installer](https://github.com/parhamzare139/GoLAN/releases/latest) for Windows 10/11 x64. The app requires .NET 8 Desktop Runtime and administrator access for the virtual adapter. Choose a capacity or join a friend by invite or address. Share invites only with people you trust.
+
+**New in 1.7** — The public directory has been removed. Choose an accent, preview message sizes, set your usual group size and keep a personal note and favorite game on your device.
 
 GoLAN is proprietary freeware for personal, non-commercial use; see [LICENSE](LICENSE). For help, open an [issue](https://github.com/parhamzare139/GoLAN/issues). If you find it useful, consider starring the repository and watching releases.

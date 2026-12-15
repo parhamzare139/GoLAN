@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-    <version>1.6.0</version>
-    <url>https://github.com/parhamzare139/GoLAN/releases/download/v1.6.0/GoLAN_Setup_v1.6.0.exe</url>
-    <changelog>https://github.com/parhamzare139/GoLAN/releases/tag/v1.6.0</changelog>
-    <sha256>BC5AEB8AC3C790BF4FA986661D41189734965B2BFBEE0AAF6A914E6DBBBF0442</sha256>
+    <version>1.7.0</version>
+    <url>https://github.com/parhamzare139/GoLAN/releases/download/v1.7.0/GoLAN_Setup_v1.7.0.exe</url>
+    <changelog>https://github.com/parhamzare139/GoLAN/releases/tag/v1.7.0</changelog>
+    <sha256>359CA7FFF345316CF575794EB2A06D229477E533A02FDE5C9DCD8540532DA401</sha256>
     <mandatory>false</mandatory>
 </item>
