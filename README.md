@@ -34,9 +34,11 @@ GoLAN برای بازی‌های LAN روی ویندوز یک شبکهٔ مجا�
 | IP مجازی برای بازی و فهرست اعضای متصل | گفتگوی صوتی، اشتراک صفحه با صدا و انتقال فایل |
 | انتخاب بازی محبوب و نمایش اختیاری کارت شخصی | پنج رنگ، اندازهٔ متن قابل تنظیم، رابط فارسی و انگلیسی |
 
-**[تازه در ۱.۷.۱](https://github.com/parhamzare139/GoLAN/releases/tag/v1.7.1)** · در اتاق، اشتراک صفحه را بزنید و یک پنجره یا نمایشگر را انتخاب کنید. برای اینترنت کند از 480p شروع کنید. برای خواندن متن، 1080p را امتحان کنید. بیننده با دوبار کلیک روی تصویر وارد حالت تمام‌صفحه می‌شود و با Esc برمی‌گردد.
+**[تازه در ۱.۷.۲](https://github.com/parhamzare139/GoLAN/releases/tag/v1.7.2)** · در **تنظیمات ← صدا** می‌توانید «ورود با میکروفون خاموش» را فعال کنید. آزمایش محلی میکروفون ۱۰ ثانیه طول می‌کشد و صدای شما را برای دیگران نمی‌فرستد. گفتگو، صدای اشتراک صفحه و آزمایش بلندگو همگی از خروجی انتخابی شما پخش می‌شوند.
 
-**حریم صدا** · گزینهٔ صدا به‌صورت پیش‌فرض خاموش است. اگر آن را روشن کنید، صدای کل سیستم، از جمله اعلان‌ها، پخش می‌شود، حتی وقتی فقط یک پنجره را به اشتراک می‌گذارید.
+**اشتراک صفحه** · در اتاق، اشتراک صفحه را بزنید و یک پنجره یا نمایشگر را انتخاب کنید. برای اینترنت کند از 480p شروع کنید. برای خواندن متن، 1080p را امتحان کنید. بیننده با دوبار کلیک روی تصویر وارد حالت تمام‌صفحه می‌شود و با Esc برمی‌گردد.
+
+**حریم صدا** · گزینهٔ صدای سیستم در اشتراک صفحه به‌صورت پیش‌فرض خاموش است. اگر آن را روشن کنید، صدای کل سیستم، از جمله اعلان‌ها، پخش می‌شود، حتی وقتی فقط یک پنجره را به اشتراک می‌گذارید.
 
 شبکه‌ها خصوصی هستند. در پروفایل می‌توانید ظرفیت پیش‌فرض شبکه، رنگ برنامه و اندازهٔ متن گفتگو را تغییر دهید. متن کارت و بازی محبوب فقط روی همان دستگاه ذخیره می‌شوند.
 
@@ -74,7 +76,9 @@ GoLAN برای استفادهٔ شخصی و غیرتجاری رایگان است
 
 Download the [latest installer](https://github.com/parhamzare139/GoLAN/releases/latest) for Windows 10/11 x64. The app requires .NET 8 Desktop Runtime and administrator access for the virtual adapter. Choose a capacity or join a friend by invite or address. Share invites only with people you trust.
 
-**[New in 1.7.1](https://github.com/parhamzare139/GoLAN/releases/tag/v1.7.1)** · Share one window or a display in your room. Choose 480p for a limited uplink, 720p for everyday use or 1080p for fine text. Viewers can double-click for full screen and press Esc to return. Audio is off by default. Enabling it includes all system audio, even for a single window.
+**[New in 1.7.2](https://github.com/parhamzare139/GoLAN/releases/tag/v1.7.2)** · In **Settings → Audio**, enable **Join with microphone off** or run a 10-second local microphone test. New arrivals leave your mute choice unchanged. Voice chat, screen audio and the speaker test use your selected output.
+
+**Screen sharing** · Share one window or a display in your room. Choose 480p for a limited uplink, 720p for everyday use or 1080p for fine text. Viewers can double-click for full screen and press Esc to return. Audio is off by default. Enabling it includes all system audio, even for a single window.
 
 Networks are private. Choose an accent, preview message sizes, set your usual group size and keep a personal note and favorite game on your device.
 
