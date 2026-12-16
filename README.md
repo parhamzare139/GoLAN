@@ -34,7 +34,9 @@ GoLAN برای بازی‌های LAN روی ویندوز یک شبکهٔ مجا�
 | IP مجازی برای بازی و فهرست اعضای متصل | گفتگوی صوتی، اشتراک صفحه با صدا و انتقال فایل |
 | انتخاب بازی محبوب و نمایش اختیاری کارت شخصی | پنج رنگ، اندازهٔ متن قابل تنظیم، رابط فارسی و انگلیسی |
 
-**[تازه در ۱.۷.۲](https://github.com/parhamzare139/GoLAN/releases/tag/v1.7.2)** · در **تنظیمات ← صدا** می‌توانید «ورود با میکروفون خاموش» را فعال کنید. آزمایش محلی میکروفون ۱۰ ثانیه طول می‌کشد و صدای شما را برای دیگران نمی‌فرستد. گفتگو، صدای اشتراک صفحه و آزمایش بلندگو همگی از خروجی انتخابی شما پخش می‌شوند.
+**[تازه در ۱.۷.۳](https://github.com/parhamzare139/GoLAN/releases/tag/v1.7.3)** · اگر از قبل روی یک شبکه هستید، از بخش «اتاق مستقل» در صفحهٔ اصلی برای گفتگو، تماس صوتی، انتقال فایل و اشتراک صفحه استفاده کنید.
+
+**صدا** · در **تنظیمات ← صدا** می‌توانید «ورود با میکروفون خاموش» را فعال کنید. آزمایش محلی میکروفون ۱۰ ثانیه طول می‌کشد و صدای شما را برای دیگران نمی‌فرستد. گفتگو، صدای اشتراک صفحه و آزمایش بلندگو همگی از خروجی انتخابی شما پخش می‌شوند.
 
 **اشتراک صفحه** · در اتاق، اشتراک صفحه را بزنید و یک پنجره یا نمایشگر را انتخاب کنید. برای اینترنت کند از 480p شروع کنید. برای خواندن متن، 1080p را امتحان کنید. بیننده با دوبار کلیک روی تصویر وارد حالت تمام‌صفحه می‌شود و با Esc برمی‌گردد.
 
@@ -43,6 +45,16 @@ GoLAN برای بازی‌های LAN روی ویندوز یک شبکهٔ مجا�
 شبکه‌ها خصوصی هستند. در پروفایل می‌توانید ظرفیت پیش‌فرض شبکه، رنگ برنامه و اندازهٔ متن گفتگو را تغییر دهید. متن کارت و بازی محبوب فقط روی همان دستگاه ذخیره می‌شوند.
 
 ## شروع سریع
+
+### اگر از قبل روی یک لن هستید
+
+1. در صفحهٔ اصلی، از بخش **اتاق مستقل** گزینهٔ **ساخت اتاق** را انتخاب کنید. اگر از شبکهٔ مجازی دیگری مثل PacketRaft استفاده می‌کنید، آداپتور همان شبکه را انتخاب کنید.
+2. پس از ساخت، روی آدرس اتاق در بالای صفحه کلیک کنید و آن را فقط به دوستان مورد اعتماد بدهید. نمونهٔ آدرس `10.100.0.2:42777` است.
+3. دوستانتان در بخش **پیوستن به اتاق** آدرس را جای‌گذاری کنند. انتخاب خودکار از مسیر ویندوز استفاده می‌کند. در صورت نیاز آداپتور را دستی انتخاب کنید.
+
+این حالت شبکهٔ جدیدی ایجاد نمی‌کند و کدی روی سرور ثبت نمی‌کند. آدرس میزبان باید از شبکهٔ مشترک قابل دسترسی باشد و عبور UDP روی پورت اتاق مجاز باشد. در این حالت GoLAN از مودم درخواست باز کردن پورت نمی‌کند.
+
+### اگر می‌خواهید شبکهٔ مجازی GoLAN بسازید
 
 1. فایل نصب نسخهٔ تازه را از [صفحهٔ انتشار](https://github.com/parhamzare139/GoLAN/releases/latest) دانلود و نصب کنید.
 2. از «ساخت شبکهٔ مجازی» ظرفیت را انتخاب کنید و شبکه را بسازید. اگر بررسی اتصال مشکلی پیدا کرد، راهنما و گزینهٔ بررسی دوباره نمایش داده می‌شود.
@@ -76,7 +88,9 @@ GoLAN برای استفادهٔ شخصی و غیرتجاری رایگان است
 
 Download the [latest installer](https://github.com/parhamzare139/GoLAN/releases/latest) for Windows 10/11 x64. The app requires .NET 8 Desktop Runtime and administrator access for the virtual adapter. Choose a capacity or join a friend by invite or address. Share invites only with people you trust.
 
-**[New in 1.7.2](https://github.com/parhamzare139/GoLAN/releases/tag/v1.7.2)** · In **Settings → Audio**, enable **Join with microphone off** or run a 10-second local microphone test. New arrivals leave your mute choice unchanged. Voice chat, screen audio and the speaker test use your selected output.
+**[New in 1.7.3](https://github.com/parhamzare139/GoLAN/releases/tag/v1.7.3)** · Already on a LAN? In **Standalone room**, choose **Create room**, select your network adapter and click the room address to copy it. Friends choose **Join room** and paste the address. Guests can use Windows routing or select an adapter manually. These rooms require UDP connectivity to the host on the selected port (default 42777). They do not register an invite code or request UPnP port forwarding.
+
+**Audio** · In **Settings → Audio**, enable **Join with microphone off** or run a 10-second local microphone test. New arrivals leave your mute choice unchanged. Voice chat, screen audio and the speaker test use your selected output.
 
 **Screen sharing** · Share one window or a display in your room. Choose 480p for a limited uplink, 720p for everyday use or 1080p for fine text. Viewers can double-click for full screen and press Esc to return. Audio is off by default. Enabling it includes all system audio, even for a single window.
 
